@@ -26,7 +26,11 @@ Application Development course at Effat University.
 
 ## Video Demo
 
-[Watch the PUCKY Project Demo](PUCKY_GitHub_Demo.mp4)
+
+
+https://github.com/user-attachments/assets/f0337984-86cd-4cec-af35-ae05074bb030
+
+
 
 ## Application Screenshots
 ### Homepage
