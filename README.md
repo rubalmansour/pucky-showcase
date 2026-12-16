@@ -27,7 +27,17 @@ Application Development course at Effat University.
 ## Video Demo
 
 ## Application Screenshots
+### Homepage
+![Homepage](screenshots/homepage.webp)
 
+### Product Catalog
+![Product Catalog](screenshots/shop.webp)
+
+### Personalized Box Builder
+![Box Builder](screenshots/build-a-box.webp)
+
+### Custom Candy Lab
+![Custom Lab](screenshots/custom-lab.webp)
 ## Technologies
 
 | Category | Technologies |
